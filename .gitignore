@@ -1,0 +1,29 @@
+# Terraform state - contains sensitive data, never commit
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Local .terraform directories
+.terraform/
+
+# Lock file excluded here since this is a personal lab project, not a team repo -
+# if you start collaborating with others, commit .terraform.lock.hcl instead
+.terraform.lock.hcl
+
+# Variable files with real values (only commit the .example version)
+terraform.tfvars
+*.auto.tfvars
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config
+.terraformrc
+terraform.rc

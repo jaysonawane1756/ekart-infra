@@ -1,0 +1,17 @@
+# Copy this file to terraform.tfvars and fill in your real values.
+# terraform.tfvars is gitignored - never commit real AWS account specifics if this repo is public.
+
+aws_region         = "ap-south-1"
+availability_zones = ["ap-south-1a", "ap-south-1b"]
+
+# Must be an EC2 key pair that ALREADY EXISTS in your AWS account/region
+# (AWS Console > EC2 > Key Pairs > Create key pair)
+key_name = "your-ec2-keypair-name"
+
+# Ubuntu 22.04 LTS AMI for ap-south-1 (Mumbai) - verify current ID at
+# https://cloud-images.ubuntu.com/locator/ec2/ since AMI IDs change over time
+ami_id = "ami-0f58b397bc5c1f2e8"
+
+ec2_instance_type = "t2.medium"
+project_name      = "ekart"
+eks_cluster_name  = "project-cluster"
